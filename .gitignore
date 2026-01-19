@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Large files
+*.mp4
+*.pt
+
+# Data and logs
+mongodb_data/
+exports/
+outputs/
+*.txt
+*.log
+
+# IDE
+.vscode/
+.idea/
